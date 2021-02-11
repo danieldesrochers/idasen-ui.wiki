@@ -6,10 +6,10 @@
     https://www.python.org/downloads/release/python-387/
 
 ## 2. Once installed, open a command-prompt window and run each command:
-`python -m pip install --upgrade pip
-python -m pip install --upgrade wheel
-python -m pip install --upgrade wxpython
-python -m pip install --upgrade idasen`
+`python -m pip install --upgrade pip`
+`python -m pip install --upgrade wheel`
+`python -m pip install --upgrade wxpython`
+`python -m pip install --upgrade idasen`
 
 ## 3. Download idasen-ui source code from the release section
 https://github.com/danieldesrochers/idasen-ui/releases/tag/1.1.1
@@ -18,8 +18,8 @@ https://github.com/danieldesrochers/idasen-ui/releases/tag/1.1.1
 For example  c:\temp\idasen-ui-1.1.1\idasen-ui\idasen-ui.py
 
 ## 5. From a command-prompt window, change to the directory of idasen-ui.py, run the python script
-`cd c:\temp\idasen-ui-1.1.1\idasen-ui
-python idasen-ui.py`
+`cd c:\temp\idasen-ui-1.1.1\idasen-ui`
+`python idasen-ui.py`
 
 ## 6. Enable/Disable file logging
 By default with version 1.1.1, Myapp.log file will be created next to idasen-ui.py
