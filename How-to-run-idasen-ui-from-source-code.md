@@ -24,6 +24,7 @@ For example  c:\temp\idasen-ui-1.1.1\idasen-ui\idasen-ui.py
 ## 5. From a command-prompt window, change to the directory of idasen-ui.py, run the python script
 
 `cd c:\temp\idasen-ui-1.1.1\idasen-ui`
+
 `python idasen-ui.py`
 
 ## 6. Enable/Disable file logging
