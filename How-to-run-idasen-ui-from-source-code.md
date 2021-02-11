@@ -1,6 +1,6 @@
 # How-to run Idasen-Ui from the source code
 
-**This procedure is for experienced users and not supported by beginners.**
+**This procedure is for experienced users and not supported for beginners.**
 
 ## 1. Install Python 3.8.7 for Windows using Windows installer (64-bit)
     https://www.python.org/downloads/release/python-387/
