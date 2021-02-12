@@ -16,27 +16,26 @@
 `python -m pip install --upgrade idasen`
 
 ## 3. Download idasen-ui source code from the release section
-https://github.com/danieldesrochers/idasen-ui/releases/tag/1.1.1
+https://github.com/danieldesrochers/idasen-ui/releases
 
 ## 4. Extract to the source code to any folder and locate the source file idasen-ui.py
-For example  c:\temp\idasen-ui-1.1.1\idasen-ui\idasen-ui.py
+For example  c:\temp\idasen-ui\idasen-ui.py
 
 ## 5. From a command-prompt window, change to the directory of idasen-ui.py, run the python script
 
-`cd c:\temp\idasen-ui-1.1.1\idasen-ui`
+`cd c:\temp\idasen-ui`
 
 `python idasen-ui.py`
 
 ## 6. Enable/Disable file logging
 
-By default with version 1.1.1, Myapp.log file will be created next to idasen-ui.py
-To disable file logging and log to console, 
+To enable/disable file logging and/or log to console, 
 
 - Edit the idasen-ui config file
 
 `   c:\Users\<yourUser>\.config\idasen-ui\idasen-ui.yaml`
 
-- Set log_to_file to 0 
+- Set log_to_file to 0 (disable) or 1 (enable) 
 
 `    log_to_file=0`
 
